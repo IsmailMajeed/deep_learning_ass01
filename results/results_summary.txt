@@ -1,0 +1,19 @@
+
+LeNet-5 on MNIST - Results Summary
+===================================
+Architecture: LeNet-5 (3 Conv, 2 AvgPool, 2 Dense layers)
+Input Size: 32x32 (padded from 28x28)
+Training Epochs: 10
+Batch Size: 64
+Learning Rate: 0.001
+Optimizer: Adam
+Loss Function: CrossEntropyLoss
+
+Training Results:
+- Final Training Loss: 0.0201
+- Final Training Accuracy: 99.33%
+- Final Test Accuracy: 98.95%
+- Best Test Accuracy: 98.95%
+
+Model Parameters: 61,706
+    
